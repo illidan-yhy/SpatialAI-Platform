@@ -1,0 +1,88 @@
+/* Element Plus 主题覆盖 */
+:root {
+  --el-color-primary: #2563eb;
+  --el-color-primary-light-3: #3b82f6;
+  --el-color-primary-light-5: #60a5fa;
+  --el-color-primary-light-7: #93c5fd;
+  --el-color-primary-light-8: #bfdbfe;
+  --el-color-primary-light-9: #dbeafe;
+  --el-color-primary-dark-2: #1d4ed8;
+  --el-color-success: #16a34a;
+  --el-color-warning: #f59e0b;
+  --el-color-danger: #dc2626;
+  --el-color-info: #6b7280;
+  --el-border-radius-base: 8px;
+  --el-border-radius-small: 6px;
+  --el-border-radius-round: 20px;
+  --el-font-size-base: 14px;
+  --el-menu-item-height: 48px;
+  --el-menu-sub-item-height: 40px;
+}
+
+/* Element Plus 组件覆盖 */
+.el-card {
+  border-radius: var(--app-radius-lg) !important;
+  border: 1px solid var(--app-border) !important;
+  box-shadow: var(--app-shadow-sm) !important;
+}
+
+.el-table {
+  font-size: 14px;
+}
+
+.el-table th.el-table__cell {
+  background-color: #f9fafb !important;
+  color: var(--app-text-secondary);
+  font-weight: 600;
+}
+
+.el-button--primary {
+  --el-button-bg-color: var(--app-primary);
+  --el-button-border-color: var(--app-primary);
+  --el-button-hover-bg-color: var(--app-primary-light);
+  --el-button-hover-border-color: var(--app-primary-light);
+  --el-button-active-bg-color: var(--app-primary-dark);
+  --el-button-active-border-color: var(--app-primary-dark);
+}
+
+.el-menu {
+  border-right: none !important;
+}
+
+.el-menu-item.is-active {
+  background-color: var(--el-color-primary-light-9) !important;
+  color: var(--app-primary) !important;
+  font-weight: 600;
+}
+
+.el-drawer {
+  --el-drawer-padding-primary: 20px;
+}
+
+.el-dialog {
+  --el-dialog-padding-primary: 24px;
+  border-radius: var(--app-radius-lg);
+}
+
+/* 上传区域样式 */
+.el-upload-dragger {
+  border: 2px dashed var(--app-border);
+  border-radius: var(--app-radius-lg);
+  transition: all 0.3s;
+}
+
+.el-upload-dragger:hover {
+  border-color: var(--app-primary);
+  background-color: var(--el-color-primary-light-9);
+}
+
+/* 进度条 */
+.el-progress-bar__outer {
+  border-radius: 4px;
+}
+
+/* 标签 */
+.el-tag {
+  border-radius: 4px;
+  font-weight: 500;
+}

@@ -1,0 +1,65 @@
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+logs/
+*.orig
+*.bak
+
+# Local data and private compute dependencies
+storage/
+data/
+/uploads/
+/backend/uploads/
+platform_deployment/
+weights/
+checkpoints/
+*.h5ad
+*.h5
+*.tif
+*.tiff
+*.svs
+*.ndpi
+*.dcm
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+*.ipynb
+*.dump
+*.sqlite*
+*.db
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+*.egg-info/
+
+# Frontend
+node_modules/
+.pnpm-store/
+.vite/
+dist/
+coverage/
+*.tsbuildinfo
+.eslintcache
+
+# Editor and OS
+.idea/
+.vscode/
+.claude/
+.codex/
+.DS_Store
+Thumbs.db

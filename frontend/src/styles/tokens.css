@@ -1,0 +1,41 @@
+:root {
+  /* 主色 */
+  --app-primary: #2563eb;
+  --app-primary-light: #3b82f6;
+  --app-primary-dark: #1d4ed8;
+
+  /* 强调色 */
+  --app-accent: #06b6d4;
+  --app-accent-light: #22d3ee;
+
+  /* 状态色 */
+  --app-success: #16a34a;
+  --app-success-light: #22c55e;
+  --app-warning: #f59e0b;
+  --app-warning-light: #fbbf24;
+  --app-danger: #dc2626;
+  --app-danger-light: #ef4444;
+
+  /* 中性色 */
+  --app-bg: #f5f7fb;
+  --app-card-bg: #ffffff;
+  --app-text-primary: #111827;
+  --app-text-secondary: #6b7280;
+  --app-text-tertiary: #9ca3af;
+  --app-border: #e5e7eb;
+  --app-border-light: #f3f4f6;
+
+  /* 尺寸 */
+  --app-radius-sm: 6px;
+  --app-radius: 8px;
+  --app-radius-lg: 12px;
+  --app-radius-xl: 16px;
+  --app-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --app-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --app-shadow-lg: 0 4px 6px rgba(0, 0, 0, 0.07), 0 2px 4px rgba(0, 0, 0, 0.06);
+
+  /* 侧栏 */
+  --app-sidebar-width: 240px;
+  --app-sidebar-collapsed-width: 64px;
+  --app-header-height: 60px;
+}
